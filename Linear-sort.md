@@ -1,15 +1,13 @@
-Sortowanie liniowe
-
-Napisz program sortujący stabilnie w czasie liniowym pary liczb. Sortowanie niestabilne może liczyć na 40% punktów.
-Wejście
-
-Na wejściu zostanie podana liczba par liczb: n. Po niej podanych będzie n par liczb. Ostatnią liczbą na wejściu będzie rodzaj testu (0 lub 1). Wartości liczb będą nieujemne nie przekroczą n-1.
-Wyjście
-
-W przypadku testu typu 0 należy wypisać posortowane niemalejąco pierwsze wartości z każdej pary (rozdzielone białym znakiem). W przypadku testu typu 1 należy wypisać pary liczb (rozdzielone przecinkiem, bez żadnych białych znaków pomiędzy) posortowane stabilnie niemalejąco według pierwszej wartości z pary.
-Przykład
-
-Wejście
+Write a program sorting the numbers steadily in the linear time.
+### Input
+* `n` - the number of pairs of numbers will be given at the input. It will be followed by n pairs of numbers.
+* The last number on the input will be the test type (`0` or `1`). The number values will not exceed `n-1`.
+### Output
+In the type `0` test, the first values of each pair (separated by a white mark) must be printed out in a sorted, non-declining order.
+For type `1` test pairs of numbers (distributed by comma, without any white characters between) should be printed in a stable, non-decreasing order by the first value of the pair.
+## Example
+### Input
+```
 10
 2 3
 2 2
@@ -22,8 +20,9 @@ Wejście
 3 1
 4 0
 0
-
-Wyjście
+```
+### Output
+```
 1
 1
 1
@@ -34,9 +33,9 @@ Wyjście
 3
 3
 4
-
-
-Wejście
+```
+### Input
+```
 10
 2 3
 2 2
@@ -49,8 +48,9 @@ Wejście
 3 1
 4 0
 1
-
-Wyjście
+```
+### Output
+```
 1,1
 1,2
 1,3
@@ -61,3 +61,4 @@ Wyjście
 3,3
 3,1
 4,0
+```

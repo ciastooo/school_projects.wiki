@@ -1,5 +1,3 @@
-## Stack machine
-
 Write a program that performs the following operations on a stack of integers. The stack should be implemented as a non-directional list.
 * ___integer___ - insert number at the top of the stack
 * ___p___ - print out stack (from top to bottom)

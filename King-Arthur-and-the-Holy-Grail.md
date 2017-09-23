@@ -1,22 +1,15 @@
-Król Artur i Święty Graal
-
-Król Artur wraz ze swymi rycerzami otrzymał misję odnalezienia Świętego Graala. Wiadomo, że Graal znajduje się gdzieś w Anglii (tam też ma swój zamek król Artur). Podczas wędrówki może jednak spotkać się z przeciwnościami: może natknąć się na Czarnego Rycerza, którego musi pokonać (i to za każdym razem, gdy go spotka) lub trafić na Rycerzy Mówiących Ni, których musi ułaskawić przynosząc im krzak (który może nabyć u sprzedawcy krzaków). Twoim zadaniem jest wskazanie królowi najkrótszej trasy do Świętego Graala.
-Uwaga: królowi nie przystoi podróżować z krzakiem (chyba, że ma Misję), więc nie może "na zapas" nabyć krzaku. Dopiero, gdy natknie się na Rycerzy Mówiących Ni, musi wyruszyć do sprzedawcy, nabyć krzak i jak najszybciej wrócić do Rycerzy.
-Wejście
-
-Na wejściu zostanie podany graf – mapa Anglii. W pierwszej linii pojawi się n – liczba osad w Anglii oraz k – czas potrzebny na pokonanie Czarnego Rycerza (w godzinach). W kolejnych n liniach pojawią się opisy dróg wychodzących z i-tej osady w formacie:
-typ m c1 d1 ... cm dm
-gdzie:
-typ opisuje i-tą osadę: 0 oznacza zwyczajną osadę, 1 sprzedawcę krzaków, 2 obozowisko Czarnego Rycerza, 3 postój Rycerzy Mówiących Ni, 4 oznacza zamek króla Artura (skąd wyrusza na swoją misję) zaś 5 oznacza miejsce, w którym ukryty jest Święty Graal,
-m opisuje liczbę dróg wychodzących z i-tej osady,
-ci opisuje cel i-tej drogi (numer osady, do której prowadzi),
-di opisuje długość i-tej drogi (w godzinach).
-Wyjście
-
-Na wyjściu należy wypisać kolejne numery osad, przez które król Artur wraz ze swoją drużynę musi przejść, by jak najszybciej odnaleźć Świętego Graala.
-Przykład
-
-Wejście
+King Arthur and his knights were given the mission of finding the Holy Grail. It is known that Grail is located somewhere in England (It is also where King Arthur's castle is located). However, during the journey he may encounter difficulties: he may come across the Black Knight, whom he must defeat (every time he meets him) or meet the Knights who say "Ni", whom he has to bring the bushes (which he can buy from a bush dealer). Your task is to find the shortest route to Holy Grail.
+Note: The king is not willing to travel with the bush (unless he has a Mission). Only when he encounters the Talking Knights will he have to go to the seller, buy a bush and return to the Knights as soon as possible.
+## Input
+A graph - the map of England - will be given at the input. The first line will show `n` - the number of settlements in England and `k` - the time needed to defeat the Black Knight (in hours). In the following `n` lines, the descriptions of roads leaving the `i-th` settlement will appear in the following format:
+`type m c1 d1 d1... cm dm`
+* `type` describes the `i-th` settlement: `0` - ordinary settlement, `1` - seller of bushes, `2` - camp of the Black Knight, `3` - stops of the Ni Speaking Knights, `4` - means the castle of King Arthur (where he sets out for his mission) and `5` - means the place where the Holy Grail is hidden, `m` describes the number of roads leaving the `i-th` settlement, `ci` describes the destination of the `i-th` (settlement number to which it leads)
+`di` describes the length of the `i-th` road (in hours).
+## Output
+At the output you should write down successive numbers of settlements, through which King Arthur and his team have to pass in order to find the Holy Grail as soon as possible.
+## Example
+### Input
+```
 7 2
 4 2 1 4 4 1
 0 2 0 4 2 8
@@ -25,7 +18,8 @@ Wejście
 3 3 0 1 3 1 5 1
 2 2 4 1 6 1
 1 1 5 1
-
-
-Wyjście
+```
+### Output
+```
 0 4 5 6 5 4 3 
+```

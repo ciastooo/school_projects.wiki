@@ -1,25 +1,26 @@
-Tablice haszowane
-
-Napisz program śledzący ilość przelanych pieniędzy. Na wejście podane będą polecenia w formacie:
-+ od do ile - od wpłaca na konto do ile pieniędzy
-? od do - polecenie wypisania na ekran dotychczasowej sumy pieniędzy przelanych przez od na konto do
-
-Uwaga: nie należy liczyć stanu konta, tylko sumę przelanych pieniędzy:
+Write a program to track the amount of money you have transferred. The input will be given commands in the following format
+* `+ A B amount` - transfer money from `A` to `B`
+* `? A B` - sum of total transfered money from `A` to `B`
+### You should not count your account balance, but only the sum of money transferred
+* Account names will consist of a maximum of 16 lower case letters and accents
+* The sum of payments for each pair will not exceed the int-a range
+* Use the hashed table with separate chaining to resolve a collision.
+## Example
+### Input
+```
 + A B 10
 + A B 10
 + B A 5
 ? A B
 ? B A
-powinno wypisać:
+```
+### Output
+```
 20
 5
-
-Nazwy od i do będą napisami składającymi się z maksymalnie 16 małych liter i znaku podkreślenia. Suma wpłat dla każdej pary nie przekroczy zakresu int-a.
-Należy skorzystać z tablicy haszowanej z łańcuchowaniem oddzielnym do rozwiązywania kolizji
-
-Przykład
-
-Wejście:
+```
+### Input
+```
 + rychu miro 10
 + marek_d tomek 100
 + marek_d lew 20
@@ -33,8 +34,9 @@ Wejście:
 ? tomek marek_d
 ? lew marek_d
 ? adam lew
-
-Wyjście:
+```
+### Output
+```
 10
 100
 20
@@ -43,3 +45,4 @@ Wyjście:
 0
 0
 0
+```
